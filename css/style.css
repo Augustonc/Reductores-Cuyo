@@ -1,0 +1,57 @@
+/**
+ * ==================================================================================
+ * HOJA DE ESTILOS PRINCIPAL (style.css)
+ * ==================================================================================
+ * Este archivo contiene los estilos personalizados para el sitio de Reductores Cuyo.
+ * La mayor parte del diseño se basa en Tailwind CSS, por lo que este archivo
+ * solo contiene clases de utilidad y estilos específicos que no son fácilmente
+ * configurables con Tailwind.
+ * ==================================================================================
+ */
+
+/*
+ * Paleta de colores principal para mantener la consistencia de la marca.
+ */
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f9fafb; /* Color de fondo base */
+}
+
+.color-primary {
+  color: #a20000; /* Rojo oscuro principal para textos y detalles */
+}
+
+.bg-primary {
+  background-color: #b91c1c; /* Rojo para fondos de botones y elementos destacados */
+}
+
+.hover-bg-primary:hover {
+  background-color: #b91c1c; /* Efecto hover para elementos con fondo primario */
+}
+
+.color-dark {
+  color: #111827; /* Tono oscuro para textos principales */
+}
+
+.bg-dark {
+  background-color: #111827; /* Fondo oscuro para secciones como el header y footer */
+}
+
+/*
+ * Estilo para el botón flotante de WhatsApp.
+ * Se mantiene fijo en la esquina inferior derecha.
+ */
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 50;
+}
+
+/*
+ * Estilo para los enlaces de navegación.
+ * Define el color al pasar el cursor sobre ellos.
+ */
+.nav-link:hover {
+  color: #b91c1c;
+}
